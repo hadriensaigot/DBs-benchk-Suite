@@ -1,0 +1,5 @@
+dataset_dir,neo4j_url,neo4j_db,neo4j_import_dir,rel_type,latency_ms,latency_sec
+datasets/20mb,http://localhost:7474,neo4j,/opt/homebrew/Cellar/neo4j/2025.12.1/libexec/import,ACTED_IN,30,0.030000
+datasets/20mb,http://localhost:7474,neo4j,/opt/homebrew/Cellar/neo4j/2025.12.1/libexec/import,DIRECTED,4,0.004000
+datasets/20mb,http://localhost:7474,neo4j,/opt/homebrew/Cellar/neo4j/2025.12.1/libexec/import,PRODUCED,2,0.002000
+datasets/20mb,http://localhost:7474,neo4j,/opt/homebrew/Cellar/neo4j/2025.12.1/libexec/import,WROTE,1815,1.815000

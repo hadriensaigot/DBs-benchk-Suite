@@ -1,0 +1,27 @@
+Group [€“9]
+--------------------
+SELECT (Gauss), mean_total=912.50, mean_avg=1.063520, mean_slowdown=1.0000, mean_ops=858.00
+SELECTION *, mean_total=5046.30, mean_avg=0.588010, mean_slowdown=5.5493, mean_ops=8582.00
+PROJECTION, mean_total=1269.30, mean_avg=0.147903, mean_slowdown=1.3987, mean_ops=8582.00
+AGGREGATION, mean_total=1266.20, mean_avg=0.147541, mean_slowdown=1.3974, mean_ops=8582.00
+
+Group [€“19]
+--------------------
+Group [€“9]
+--------------------
+SELECT (Gauss), mean_total=976.00, mean_avg=1.137529, mean_slowdown=1.0000, mean_ops=858.00
+SELECTION *, mean_total=5295.70, mean_avg=0.617071, mean_slowdown=5.4221, mean_ops=8582.00
+PROJECTION, mean_total=1322.10, mean_avg=0.154055, mean_slowdown=1.3552, mean_ops=8582.00
+AGGREGATION, mean_total=1301.70, mean_avg=0.151678, mean_slowdown=1.3366, mean_ops=8582.00
+
+Group [€“19]
+--------------------
+Group [€“9]
+--------------------
+SELECT (Gauss), mean_total=958.70, mean_avg=1.117366, mean_slowdown=1.0000, mean_ops=858.00
+SELECTION *, mean_total=5078.40, mean_avg=0.591750, mean_slowdown=5.2821, mean_ops=8582.00
+PROJECTION, mean_total=1286.30, mean_avg=0.149884, mean_slowdown=1.3401, mean_ops=8582.00
+AGGREGATION, mean_total=1267.40, mean_avg=0.147681, mean_slowdown=1.3218, mean_ops=8582.00
+
+Group [€“19]
+--------------------

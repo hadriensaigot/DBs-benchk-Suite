@@ -1,0 +1,4 @@
+dataset,edges_loaded,load_time_sec,nodes_total,edges_total,lwcc_time_sec,lwcc_nodes,lwcc_edges,bfs_start_node,bfs_time_sec,bfs_nodes_reached
+datasets/40mb/part3.txt,1376579,0.667187,941184,1376579,0.50961,876667,1322940,1725507,0.116382,876667
+datasets/40mb/part3.txt,1376579,0.63408,941184,1376579,0.443897,876667,1322940,1725507,0.100746,876667
+datasets/40mb/part3.txt,1376579,0.675845,941184,1376579,0.452588,876667,1322940,1725507,0.103169,876667
